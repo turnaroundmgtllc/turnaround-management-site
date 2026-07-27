@@ -108,3 +108,16 @@ Two things about it that are easy to break:
   submission is silently thrown away with no error anywhere.
 - Netlify only looks for forms when the site is built. Turning the Forms feature on in
   settings does nothing until the next deploy runs.
+
+---
+
+## Launch status (2026-07-27)
+
+- Domain `turnaroundmanagementllc.com` is registered and pointed at this project.
+- This repo was transferred to `turnaroundmgtllc` and made public the same day — Netlify's
+  free plan only allows one recognized Git contributor on a private repo, and building
+  under a shared repo needs it public (or `craigoj` linked under Netlify's own
+  "manage Git contributors" setting, if this ever needs to go private again).
+- Still needed on the Netlify project before the site is actually indexable and the CMS
+  sign-in works: the `SITE_URL`, `OAUTH_CLIENT_ID`, and `OAUTH_CLIENT_SECRET` environment
+  variables (Project configuration > Environment variables), then a redeploy.
