@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      This robots tag is a PLACEHOLDER. vite.config.js replaces it at build time with
+      the correct tag plus canonical/OG/schema, driven by the single SITE_URL variable.
+      Do not hand-edit it. See the comment block in vite.config.js for why.
+    -->
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Turnaround Management — Dayton Real Estate Investor</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Work+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!--
+      NETLIFY FORMS DETECTION STUB — do not delete, do not move to a React component.
+
+      Netlify registers a form by parsing the HTML it receives AT DEPLOY TIME. A form that
+      only ever exists after React mounts is invisible to that parser, so submissions 404
+      and the leads are silently lost. This program has already shipped that exact bug twice
+      (Lawrence Insurance P10, Lyons Dynasty P55), and on THIS site it would be total: the
+      phone number and email address are deliberately not published anywhere, so this form
+      is the only way anyone can reach Sylvester at all.
+
+      This hidden copy is what Netlify parses. The visible form in App.jsx posts to it by
+      matching the form-name value below.
+    -->
+    <form name="contact" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <textarea name="message"></textarea>
+      <input type="text" name="quiz-summary" />
+      <input type="text" name="bot-field" />
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

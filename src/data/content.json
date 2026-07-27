@@ -1,0 +1,198 @@
+{
+  "business": {
+    "name": "Turnaround Management",
+    "legalName": "Turnaround Management, LLC",
+    "founderName": "Sylvester Ballard",
+    "city": "Dayton",
+    "serviceArea": "Dayton and the surrounding area",
+    "metaTitle": "Turnaround Management — Dayton Real Estate Investor",
+    "metaDescription": "Dayton, Ohio real estate investor. If you have a property that needs work, bring it to me. Also mentoring investors and property managers scaling their own portfolio.",
+    "disclaimer": "Turnaround Management is a buyer purchasing for its own account. It is not a licensed real estate brokerage and does not represent sellers.",
+    "photoCredit": "Photography is stock and free-use imagery of Dayton, not photographs of Turnaround Management properties."
+  },
+  "nav": [
+    { "label": "Properties", "href": "#properties" },
+    { "label": "Track Record", "href": "#story" },
+    { "label": "The Process", "href": "#process" },
+    { "label": "Mentoring", "href": "#mentoring" },
+    { "label": "FAQ", "href": "#faq" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "headerCta": "Start a Conversation",
+  "hero": {
+    "kicker": "Real Estate Investor — Dayton, Ohio",
+    "headline": "Got a Dayton property that needs work?",
+    "headlineEmphasis": "That's the whole idea.",
+    "body": "I buy and turn around residential property in Dayton. Tired rentals, vacant houses, places other people have given up on. If you've got one, let's have a real conversation about it.",
+    "primaryCta": "Bring Me a Property",
+    "secondaryCta": "Or learn how I built it",
+    "image": "/assets/img/north-main-street-dayton.jpg",
+    "imageAlt": "North Main Street, Dayton, Ohio"
+  },
+  "properties": {
+    "label": "What I Look At",
+    "title": "The property doesn't need to be pretty.",
+    "lede": "Needing work is usually the point. That's the kind of property I've spent years buying, fixing, and putting back into service in this city.",
+    "criteria": [
+      "Tired rentals you're done managing",
+      "Vacant or boarded houses",
+      "Inherited property you didn't plan for",
+      "Places that need more repair than you want to take on",
+      "Single-family and small multi-family",
+      "In and around the City of Dayton"
+    ],
+    "stance": "I'm a buyer, not an agent.",
+    "stanceEmphasis": "I don't list or sell property for other people",
+    "stanceTail": " — I buy it for my own portfolio."
+  },
+  "story": {
+    "label": "The Track Record",
+    "title": "This isn't theory.",
+    "quote": "I started with a single rental and built it into a portfolio, one property at a time, right here in Dayton.",
+    "attribution": "Sylvester Ballard, Turnaround Management"
+  },
+  "photoBand": {
+    "image": "/assets/img/suburban-house-2.jpg",
+    "imageAlt": "A residential property",
+    "caption": "Real houses, real tenants, real Dayton streets. Not a spreadsheet exercise."
+  },
+  "process": {
+    "label": "How a Deal Goes",
+    "title": "Four steps, no runaround.",
+    "lede": "You'll know quickly whether this is a fit. I'd rather give you a straight no than waste your time.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Tell me about the property",
+        "body": "Address, rough condition, and what's going on with it. A few sentences is plenty to start."
+      },
+      {
+        "number": "02",
+        "title": "We talk",
+        "body": "A real conversation, not a form letter. I'll ask what you're trying to accomplish and tell you honestly whether I'm the right buyer for it."
+      },
+      {
+        "number": "03",
+        "title": "I take a look",
+        "body": "I walk the property or review what you've got. No charge, no obligation on either side."
+      },
+      {
+        "number": "04",
+        "title": "Straight answer",
+        "body": "If it works, we talk terms. If it doesn't, I'll tell you why, and often point you toward something that does."
+      }
+    ]
+  },
+  "mentoring": {
+    "label": "The Other Half",
+    "title": "Building your own portfolio instead?",
+    "lede": "Not everyone who reaches out has a property to sell. Some want to build what I built. I work with a small number of people at a time on exactly that.",
+    "paths": [
+      {
+        "index": "Path One",
+        "title": "Investors with 1 or 2 properties",
+        "body": "You own a property or two and want to scale into a real portfolio, without learning every lesson the expensive way.",
+        "cta": "Book a free consultation"
+      },
+      {
+        "index": "Path Two",
+        "title": "New property management companies",
+        "body": "You're standing up a management business and want it built on the right systems from the start, not trial and error.",
+        "cta": "Book a free consultation"
+      }
+    ],
+    "offer": [
+      {
+        "word": "First",
+        "body": "A free consultation. A real conversation about where you are and where you want to go."
+      },
+      {
+        "word": "Then",
+        "body": "If it's a fit, an ongoing program built around your goals, not a generic course."
+      }
+    ]
+  },
+  "faq": {
+    "label": "Frequently Asked",
+    "title": "Questions I hear most.",
+    "items": [
+      {
+        "q": "What kind of properties do you look at?",
+        "a": "Residential property in and around Dayton, especially places that need work. Tired rentals, vacant houses, inherited property, or a building you're just done managing."
+      },
+      {
+        "q": "Does the property need to be in good shape?",
+        "a": "No. Needing work is usually the point. That's the kind of property I've spent years turning around."
+      },
+      {
+        "q": "What happens after I reach out about a property?",
+        "a": "We have a real conversation about the property and your situation. You get a straight answer either way, and there's no obligation."
+      },
+      {
+        "q": "Do you manage my property for me?",
+        "a": "No. I invest in property and I mentor people building their own portfolios. I don't manage property for other owners."
+      },
+      {
+        "q": "I only own one property. Is that enough to start?",
+        "a": "That's exactly who the mentoring is for. Most people I work with start with one property and want a real plan for the next."
+      },
+      {
+        "q": "What does the mentoring cost?",
+        "a": "That depends on where you're starting. We cover it directly on the free call."
+      }
+    ]
+  },
+  "quiz": {
+    "label": "Not Sure Where You Fit?",
+    "title": "Three quick questions.",
+    "resultPrompt": "Here's what I'd suggest.",
+    "questions": [
+      {
+        "field": "who",
+        "prompt": "Which best describes you?",
+        "options": [
+          { "value": "have-a-property", "label": "I have a property or a deal to bring you" },
+          { "value": "1-2-properties", "label": "I own 1-2 rental properties and want to grow" },
+          { "value": "pm-company", "label": "I run a property management company" },
+          { "value": "just-exploring", "label": "I don't own property yet, just exploring" }
+        ]
+      },
+      {
+        "field": "challenge",
+        "prompt": "What's the situation?",
+        "options": [
+          { "value": "property-needs-work", "label": "A property that needs more work than I want to take on" },
+          { "value": "financing", "label": "Financing the next property" },
+          { "value": "systems", "label": "Systems: screening, maintenance, collections" },
+          { "value": "help", "label": "Knowing when to bring in outside help" },
+          { "value": "other", "label": "Something else" }
+        ]
+      },
+      {
+        "field": "timeline",
+        "prompt": "How soon are you looking to move?",
+        "options": [
+          { "value": "right-away", "label": "Right away" },
+          { "value": "next-few-months", "label": "In the next few months" },
+          { "value": "not-yet", "label": "Just exploring for now" }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "label": "Get Started",
+    "title": "Tell me about the property, or about what you're building.",
+    "basedInLabel": "Based in",
+    "basedInValue": "Dayton, Ohio",
+    "servingLabel": "Serving",
+    "note": "I read every message myself and respond personally.",
+    "submitLabel": "Send It Over",
+    "namePlaceholder": "Name",
+    "emailPlaceholder": "Email",
+    "phonePlaceholder": "Phone",
+    "messagePlaceholder": "Tell me about the property, or what you're working on",
+    "successTitle": "Thanks. Your message is on its way.",
+    "successBody": "I read every message myself. You'll hear back from me directly, usually within a day or two.",
+    "errorBody": "Something went wrong sending that. Please try again in a moment."
+  }
+}

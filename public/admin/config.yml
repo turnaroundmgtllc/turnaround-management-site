@@ -1,0 +1,223 @@
+# Sveltia CMS — Sylvester's visual editor for the whole site.
+#
+# Every word visible on the site is editable here. Saving commits straight to the
+# GitHub repo, which triggers a Netlify rebuild. There is no separate database.
+#
+# __SITE_URL__ is substituted at build time from vite.config.js. Do not hard-code
+# a URL here: if it points at the old preview after the domain moves, the GitHub
+# sign-in popup authenticates against the wrong origin and the editor stops working.
+
+backend:
+  name: github
+  repo: craigoj/turnaround-management-site
+  branch: main
+  base_url: __SITE_URL__
+  auth_endpoint: /.netlify/functions/auth
+
+# Local editing during development. Run `npm run dev`, open /admin, and click
+# "Work with Local Repository" — Sveltia uses the browser's File System Access API
+# to read and write the repo folder directly. Chromium browsers only (Chrome, Edge).
+# There is NO proxy server package to install; earlier notes on this account said to
+# run `npx @sveltia/cms-proxy-server`, which does not exist on npm.
+local_backend: true
+
+media_folder: public/assets/img
+public_folder: /assets/img
+
+collections:
+  - name: content
+    label: Website Content
+    files:
+      - name: business
+        label: Business Details
+        file: src/data/content.json
+        editor:
+          preview: false
+        fields:
+          - name: business
+            label: Business Details
+            widget: object
+            fields:
+              - { name: name, label: Business name, widget: string }
+              - { name: legalName, label: Legal name, widget: string }
+              - { name: founderName, label: Your name, widget: string }
+              - { name: city, label: City, widget: string }
+              - { name: serviceArea, label: Service area, widget: string }
+              - name: metaTitle
+                label: Browser tab title
+                widget: string
+                hint: Also the headline Google shows in search results. Keep it under about 60 characters.
+              - name: metaDescription
+                label: Search result description
+                widget: text
+                hint: The paragraph Google shows under your title in search results. Aim for 140 to 160 characters.
+              - name: disclaimer
+                label: Legal disclaimer
+                widget: text
+                hint: >
+                  Required. This sentence must appear on the site and is shown twice.
+                  It is what keeps the site clear that you buy for your own account and
+                  are not acting as a licensed real estate brokerage. Do not remove it.
+                  Talk to Craig or your attorney before changing the wording.
+              - { name: photoCredit, label: Photo credit line, widget: text }
+
+          - name: nav
+            label: Menu Links
+            widget: list
+            fields:
+              - { name: label, label: Menu text, widget: string }
+              - { name: href, label: Links to section, widget: string, hint: "For example #contact" }
+
+          - { name: headerCta, label: Top-right button text, widget: string }
+
+          - name: hero
+            label: Top of Page
+            widget: object
+            fields:
+              - { name: kicker, label: Small line above the headline, widget: string }
+              - { name: headline, label: Headline, widget: string }
+              - { name: headlineEmphasis, label: Headline, second half (shown in red italic), widget: string }
+              - { name: body, label: Opening paragraph, widget: text }
+              - { name: primaryCta, label: Main button text, widget: string }
+              - { name: secondaryCta, label: Second button text, widget: string }
+              - { name: image, label: Photo, widget: image }
+              - name: imageAlt
+                label: Photo description
+                widget: string
+                hint: Describes the photo for people using a screen reader, and for Google. Say what is actually in the picture.
+
+          - name: properties
+            label: "Section: What I Look At"
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - { name: lede, label: Intro paragraph, widget: text }
+              - name: criteria
+                label: The list of what you look for
+                widget: list
+                field: { name: item, label: Item, widget: string }
+              - { name: stance, label: "Buyer statement, first part", widget: string }
+              - { name: stanceEmphasis, label: "Buyer statement, emphasised middle", widget: string }
+              - { name: stanceTail, label: "Buyer statement, ending", widget: string }
+
+          - name: story
+            label: "Section: Track Record"
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - name: quote
+                label: Your quote
+                widget: text
+                hint: >
+                  Keep this describing what you have built without naming a specific
+                  number of properties, and never state or imply an income or return figure.
+              - { name: attribution, label: Attribution line, widget: string }
+
+          - name: photoBand
+            label: Wide Photo Strip
+            widget: object
+            fields:
+              - { name: image, label: Photo, widget: image }
+              - { name: imageAlt, label: Photo description, widget: string }
+              - { name: caption, label: Caption, widget: text }
+
+          - name: process
+            label: "Section: How a Deal Goes"
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - { name: lede, label: Intro paragraph, widget: text }
+              - name: steps
+                label: Steps
+                widget: list
+                fields:
+                  - { name: number, label: Step number, widget: string }
+                  - { name: title, label: Step heading, widget: string }
+                  - { name: body, label: Step text, widget: text }
+
+          - name: mentoring
+            label: "Section: Mentoring"
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - { name: lede, label: Intro paragraph, widget: text }
+              - name: paths
+                label: Who it is for
+                widget: list
+                fields:
+                  - { name: index, label: Label above the heading, widget: string }
+                  - { name: title, label: Heading, widget: string }
+                  - { name: body, label: Text, widget: text }
+                  - { name: cta, label: Button text, widget: string }
+              - name: offer
+                label: How it works
+                widget: list
+                hint: >
+                  Keep this describing the free call and the ongoing program. Do not add
+                  a price, an income claim, or a promise of a specific result.
+                fields:
+                  - { name: word, label: Label, widget: string }
+                  - { name: body, label: Text, widget: text }
+
+          - name: faq
+            label: "Section: FAQ"
+            widget: object
+            hint: >
+              These questions and answers are also sent to Google as structured data.
+              Google requires the two to match, so anything edited here changes both at once.
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - name: items
+                label: Questions
+                widget: list
+                fields:
+                  - { name: q, label: Question, widget: string }
+                  - { name: a, label: Answer, widget: text }
+
+          - name: quiz
+            label: "Section: Three Questions"
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - { name: resultPrompt, label: Text above the result, widget: string }
+              - name: questions
+                label: Questions
+                widget: list
+                hint: >
+                  Editing the answer wording is safe. Do not change the "value" codes:
+                  the site uses them to decide who is bringing you a property versus who
+                  is asking about mentoring.
+                fields:
+                  - { name: field, label: Internal name, widget: string }
+                  - { name: prompt, label: Question, widget: string }
+                  - name: options
+                    label: Answers
+                    widget: list
+                    fields:
+                      - { name: value, label: Code (do not change), widget: string }
+                      - { name: label, label: Answer text, widget: string }
+
+          - name: contact
+            label: "Section: Contact Form"
+            widget: object
+            fields:
+              - { name: label, label: Small label, widget: string }
+              - { name: title, label: Heading, widget: string }
+              - { name: basedInLabel, label: "\"Based in\" label", widget: string }
+              - { name: basedInValue, label: "\"Based in\" value", widget: string }
+              - { name: servingLabel, label: "\"Serving\" label", widget: string }
+              - { name: note, label: Note under the address, widget: text }
+              - { name: submitLabel, label: Send button text, widget: string }
+              - { name: namePlaceholder, label: "Field label: name", widget: string }
+              - { name: emailPlaceholder, label: "Field label: email", widget: string }
+              - { name: phonePlaceholder, label: "Field label: phone", widget: string }
+              - { name: messagePlaceholder, label: "Field label: message", widget: string }
+              - { name: successTitle, label: Thank-you heading, widget: string }
+              - { name: successBody, label: Thank-you text, widget: text }
+              - { name: errorBody, label: Error text, widget: text }
