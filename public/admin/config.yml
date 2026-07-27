@@ -9,7 +9,7 @@
 
 backend:
   name: github
-  repo: craigoj/turnaround-management-site
+  repo: turnaroundmgtllc/turnaround-management-site
   branch: main
   base_url: __SITE_URL__
   auth_endpoint: /.netlify/functions/auth
